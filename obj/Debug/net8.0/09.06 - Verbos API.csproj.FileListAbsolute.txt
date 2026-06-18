@@ -1,0 +1,32 @@
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\appsettings.json
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\09.06 - Verbos API.exe
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\09.06 - Verbos API.deps.json
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\09.06 - Verbos API.runtimeconfig.json
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\09.06 - Verbos API.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\09.06 - Verbos API.pdb
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.csproj.AssemblyReference.cache
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.AssemblyInfoInputs.cache
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.AssemblyInfo.cs
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.csproj.CoreCompileInputs.cache
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets\msbuild.09.06 - Verbos API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets\msbuild.build.09.06 - Verbos API.props
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.09.06 - Verbos API.props
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.09.06 - Verbos API.props
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\scopedcss\bundle\09.06 - Verbos API.styles.css
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - .E5C14977.Up2Date
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\refint\09.06 - Verbos API.dll
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.pdb
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\09.06 - Verbos API.genruntimeconfig.cache
+C:\Users\486931624\Documents\09.06 - Verbos API\obj\Debug\net8.0\ref\09.06 - Verbos API.dll

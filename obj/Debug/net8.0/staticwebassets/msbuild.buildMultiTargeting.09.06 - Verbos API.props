@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\09.06 - Verbos API.props" />
+</Project>
